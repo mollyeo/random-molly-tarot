@@ -1,0 +1,3 @@
+# Optional card artwork
+
+No image files are included in this repository. The original HTML pointed at local PC files, not hosted assets. Obtain artwork only if you own it or have permission to distribute it. Put the corresponding numbered JPG files here (1.jpg–87.jpg, 89.jpg–157.jpg). The exact mapping is documented in src/cards.js, where each card has legacyImage.upright and legacyImage.reversed. The old reversed files should already be reversed images; the UI does not rotate supplied JPGs. Set data-image-deck="true" on the body element in index.html to use these files. If a file fails to load, the built-in symbolic card remains visible. Add appropriate attribution and licenses before publishing images.
